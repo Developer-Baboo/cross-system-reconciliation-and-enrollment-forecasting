@@ -1,0 +1,305 @@
+severity,issue_type,reg_no,oas_program,ums_program,oas_year,ums_year,oas_fee_paid,ums_fee_status,oas_fee_amount,ums_fee_amount,detail,suggested_action
+High,FEE_AMOUNT_MISMATCH,15-BBA-0045,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,15-BSAF-0076,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,16-BSAF-0024,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,16-BSAF-0048,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,16-BSDS-0001,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,16-BSEC-0002,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,16-MBA-0053,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,17-BSAF-0068,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,17-BSCS-0025,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,17-BSCS-0034,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,17-BSEC-0052,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,17-MBA-0032,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,18-BBA-0012,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,18-BSCS-0048,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,18-BSSE-0054,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,18-MBA-0058,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,19-BSCS-0083,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,19-BSEC-0007,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,20-BSAF-0077,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,20-BSSE-0026,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,20-MBA-0003,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,20-MBA-0029,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,20-MBA-0040,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,20-MSCS-0028,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,21-BSDS-0014,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,21-BSSE-0056,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,21-MBA-0014,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,22-BBA-0035,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,22-BBA-0056,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,22-BBA-0121,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,22-BSEC-0017,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,22-BSEC-0036,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,22-BSSE-0054,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,23-BBA-0076,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,23-BBA-0096,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,23-BSEC-0017,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,23-BSSE-0023,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,24-BBA-0115,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,24-BSAF-0015,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,24-BSAF-0028,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,24-BSAF-0047,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,24-BSSE-0071,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,25-BSAF-0018,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,25-BSCS-0052,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,25-BSEC-0027,,,,,,,140000.0,135000.0,"Difference -5,000",Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,25-BSSE-0018,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,25-MSCS-0009,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,26-BSDS-0034,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_AMOUNT_MISMATCH,26-BSSE-0004,,,,,,,,,,Tuition differs between systems. Finance to confirm the correct fee schedule.
+High,FEE_STATUS_MISMATCH,15-BBA-0019,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,15-BBA-0027,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,15-BBA-0053,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,15-BBA-0073,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,15-BBA-0125,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,15-BSAF-0072,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,15-BSCS-0037,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,15-BSEC-0019,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,15-MSCS-0020,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,16-BBA-0025,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,16-BSCS-0005,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,16-BSCS-0092,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,16-BSDS-0012,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,16-BSDS-0028,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,16-BSEC-0047,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,16-MSCS-0026,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BBA-0037,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BSAF-0031,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BSAF-0034,,,,,Y,UNPAID,140000.0,,OAS paid vs UMS UNPAID,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BSAF-0081,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BSCS-0059,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BSEC-0019,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BSSE-0013,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BSSE-0029,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-BSSE-0050,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,17-MBA-0040,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,18-BSEC-0040,,,,,Y,UNPAID,140000.0,,OAS paid vs UMS UNPAID,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,18-MBA-0004,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,18-MBA-0019,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,19-BSAF-0082,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,19-BSCS-0026,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,19-BSEC-0003,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,20-BBA-0097,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,20-BBA-0107,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,20-BBA-0131,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,20-BSEC-0005,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,20-BSEC-0025,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,20-BSSE-0012,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,20-BSSE-0036,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,20-MBA-0027,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,21-BBA-0107,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,21-BSCS-0031,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,21-BSCS-0087,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,21-MBA-0042,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,21-MSCS-0011,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,22-BBA-0018,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,22-BBA-0029,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,22-BSAF-0075,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,22-BSCS-0050,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,22-BSCS-0061,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,22-BSCS-0086,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,22-BSSE-0057,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,22-MSCS-0024,,,,,Y,UNPAID,140000.0,,OAS paid vs UMS UNPAID,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,23-BBA-0022,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,23-BSAF-0047,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,23-BSAF-0086,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,23-BSDS-0009,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,23-BSEC-0020,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,23-BSSE-0006,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,23-BSSE-0031,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,23-BSSE-0039,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,24-BSCS-0045,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,24-BSCS-0048,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,24-BSCS-0049,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,24-MSCS-0033,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,24-MSCS-0037,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,25-BSCS-0030,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,25-BSEC-0034,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,25-MBA-0015,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,25-MSCS-0042,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BBA-0001,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BBA-0027,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BBA-0071,,,,,Y,UNPAID,140000.0,,OAS paid vs UMS UNPAID,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BBA-0073,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BBA-0113,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BBA-0119,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BSAF-0044,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BSAF-0074,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BSCS-0102,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BSDS-0001,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BSDS-0033,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BSSE-0025,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-BSSE-0042,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,FEE_STATUS_MISMATCH,26-MBA-0013,,,,,,,,,,"OAS shows fee paid, UMS shows unpaid. Finance to confirm payment and correct UMS."
+High,MISSING_IN_OAS,MAN-15-001,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-15-029,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-16-015,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-16-021,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-16-026,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-17-028,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-18-004,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-18-006,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-18-011,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-18-014,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-18-030,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-19-002,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-19-012,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-19-019,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-19-020,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-19-025,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-19-027,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-20-008,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-20-009,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-21-007,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-21-013,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-21-018,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-22-022,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-22-024,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-22-031,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-23-034,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-23-035,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-24-003,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-24-017,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-24-033,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-25-032,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-26-005,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-26-010,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-26-016,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_OAS,MAN-26-023,,,,,,,,,No enrolled OAS application for UMS record,UMS record with no matching enrolled application in OAS. Verify manual or legacy entry.
+High,MISSING_IN_UMS,15-BSAF-0026,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,15-BSCS-0008,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,15-BSDS-0023,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,15-BSDS-0029,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,15-BSEC-0028,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,15-BSEC-0036,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,16-BSAF-0037,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,16-BSAF-0058,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,17-BBA-0073,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,17-BBA-0102,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,17-BSCS-0016,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,17-MBA-0006,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,17-MBA-0042,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,18-BSAF-0037,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,18-BSDS-0030,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,18-BSDS-0035,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,18-BSEC-0031,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,18-BSEC-0034,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,18-BSEC-0046,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,18-BSSE-0047,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,19-BBA-0063,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,19-BSAF-0026,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,19-BSCS-0029,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,19-BSCS-0079,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,19-MBA-0013,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,19-MSCS-0009,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,20-BBA-0022,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,20-BSAF-0026,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,20-BSDS-0006,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,20-BSEC-0004,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,21-MBA-0011,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,22-BSAF-0038,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,22-BSDS-0040,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,22-BSEC-0042,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,22-MSCS-0033,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,23-BBA-0088,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,23-BSAF-0041,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,23-BSCS-0005,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,23-BSCS-0011,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,23-BSCS-0079,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,23-BSSE-0010,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,23-BSSE-0077,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,24-BBA-0061,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,24-BSAF-0021,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,24-BSCS-0084,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,25-BBA-0082,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,25-BSAF-0031,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,25-BSCS-0024,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,25-BSEC-0050,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,26-BBA-0066,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,26-BBA-0123,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,26-BSAF-0066,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,26-BSSE-0031,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,26-BSSE-0063,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,26-MBA-0020,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+High,MISSING_IN_UMS,26-MSCS-0039,,,,,,,,,No UMS record for enrolled OAS student,Enrolled in OAS but no UMS record. Registrar to create the student record or confirm withdrawal.
+Medium,DUPLICATE_IN_UMS,15-BSCS-0005,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,15-MBA-0026,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,16-BSDS-0031,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,17-BSEC-0005,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,18-BSAF-0057,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,18-BSEC-0048,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,18-MBA-0063,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,18-MSCS-0031,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,19-BBA-0111,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,20-BSCS-0014,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,20-BSSE-0010,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,21-BSEC-0012,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,25-BBA-0083,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,26-BSAF-0009,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,26-BSAF-0041,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,26-BSSE-0039,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,DUPLICATE_IN_UMS,26-MBA-0049,,,,,,,,,2 rows in UMS,Same reg_no appears more than once in UMS. Registrar to merge or remove the duplicate.
+Medium,PROGRAM_MISMATCH,15-BBA-0003,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,15-BSCS-0022,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,15-BSCS-0041,BBA,BSCS,,,,,,,OAS BBA vs UMS BSCS,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,15-BSEC-0007,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,15-BSEC-0053,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,15-BSSE-0058,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,16-BSEC-0029,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,16-MBA-0056,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,17-BSAF-0016,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,17-BSAF-0050,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,17-BSEC-0018,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,18-BBA-0075,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,18-BSCS-0006,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,18-BSSE-0055,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,18-MBA-0022,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,19-BBA-0042,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,19-BSCS-0018,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,19-BSEC-0038,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,19-BSSE-0016,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,20-BBA-0036,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,20-BBA-0062,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,20-BSDS-0009,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,20-BSEC-0047,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,20-MBA-0069,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,22-BBA-0071,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,22-BSSE-0066,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,23-BSAF-0023,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,23-BSAF-0070,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,23-BSSE-0004,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,24-BSAF-0079,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,24-BSDS-0017,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,24-BSDS-0031,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,24-BSSE-0078,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,25-BSCS-0008,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,25-BSDS-0005,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,25-MBA-0025,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,26-BBA-0030,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,26-BBA-0110,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,26-BSAF-0008,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,26-BSCS-0092,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,26-BSDS-0013,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,PROGRAM_MISMATCH,26-BSEC-0039,,,,,,,,,,Program differs between systems. Admissions to confirm the admitted program.
+Medium,YEAR_MISMATCH,15-BSCS-0082,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,16-BBA-0063,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,16-BSCS-0089,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,18-BSCS-0090,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,18-BSSE-0029,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,19-BSCS-0013,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,21-BBA-0050,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,21-BSEC-0036,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,21-MBA-0071,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,22-BBA-0065,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,22-BBA-0119,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,22-BSAF-0064,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,22-MBA-0018,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,23-BSCS-0102,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,23-BSEC-0049,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,23-MBA-0063,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,24-BBA-0053,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,24-BSDS-0009,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,24-BSSE-0007,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,25-MBA-0002,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
+Medium,YEAR_MISMATCH,26-BSCS-0069,,,,,,,,,,Admission year differs between systems. Registrar to confirm intake year.
